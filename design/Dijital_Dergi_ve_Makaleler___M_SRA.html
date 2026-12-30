@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="tr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dijital Dergi ve Makaleler — MİSRA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="63d0b25172a7444f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gece-siyahi': '#030817',
+        'lacivert': '#071B3B',
+        'kart-rengi': '#172A46',
+        'elektrik-mavi': '#075DCC',
+        'neon-mavi': '#25A9FF',
+        'acik-mavi': '#75C8FF',
+        'beyaz': '#FFFFFF',
+        'gri': '#8D9CB4',
+        'accent': '#25A9FF',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#FB7185',
+        'light-primary': '#075DCC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D3DEFF',
+        'light-on-primary-container': '#001A43',
+        'light-secondary': '#4B5E89',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FAF9FF',
+        'light-surface-container-low': '#F2F3FD',
+        'light-surface-container': '#EDEDF7',
+        'light-surface-container-high': '#E1E2EC',
+        'light-on-surface': '#071B3B',
+        'light-on-surface-variant': '#424753',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'dark-primary': '#075DCC',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#004398',
+        'dark-on-primary-container': '#D3DEFF',
+        'dark-secondary': '#75C8FF',
+        'dark-on-secondary': '#030817',
+        'dark-surface': '#030817',
+        'dark-surface-container-low': '#071B3B',
+        'dark-surface-container': '#0E1F3D',
+        'dark-surface-container-high': '#172A46',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#8D9CB4',
+        'dark-outline': '#25A9FF',
+        'dark-outline-variant': '#1E3A63',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'poem-body': ['18px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col relative pb-24">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-low/95 backdrop-blur-md border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Geri dön" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-neon-mavi">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div>
+          <h1 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Dijital Dergi</h1>
+          <p class="font-label text-label-sm text-acik-mavi" data-design-text-token="label-sm">MİSRA Edebiyat · Sayı 14</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Makalelerde ara" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-neon-mavi">
+        <span class="material-symbols-outlined">search</span>
+      </button>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg px-page-margin pt-gutter-lg">
+
+      <!-- Article Categories -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs" role="tablist" aria-label="Makale kategorileri">
+        <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary border border-neon-mavi shadow-[0_0_12px_rgba(37,169,255,0.4)] shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Tümü</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-low text-acik-mavi border border-dark-outline-variant hover:border-neon-mavi shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">İnceleme</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-low text-acik-mavi border border-dark-outline-variant hover:border-neon-mavi shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Kitap</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-low text-acik-mavi border border-dark-outline-variant hover:border-neon-mavi shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Deneme</span>
+        </button>
+      </div>
+
+      <!-- Article of the Week Hero -->
+      <article class="rounded-lg bg-dark-surface-container-high border border-neon-mavi shadow-[0_0_24px_rgba(37,169,255,0.25)] overflow-hidden flex flex-col">
+        <div class="relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfo1t1P3UofYxlnmHNRvjS4HasJejNBvZarVn426fTUYg5AS3w1pORFhTmtD81ZdOt5Yzih34Oi1Fa2dYO6j4gFZogtn0O0OE_L_gDSmKHbvpKWgUgtG2AoKrwqwnvNpIkyzun-xhr0cDrxDzJv1Y-p3tC_H5cH8Yec-jxgWifOWC3EIvv7YYhtNV9FUdQ5AScFSGE_HYqpUiLPCQz17Pf2P3cKFw5kYOERCxNNIDYXd6ZTgM6syXq4UFgkZ2u" alt="Haftanın Makalesi" class="w-full h-44 object-cover" data-stitch-original-src="cfe7d5ce3e369db0===../../images/article_vintage_desk.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-high via-transparent to-transparent"></div>
+          <span class="absolute top-gutter-md left-gutter-md inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-gece-siyahi/85 border border-neon-mavi text-acik-mavi font-label text-label-sm" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-sm text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">auto_stories</span>
+            Haftanın Makalesi
+          </span>
+        </div>
+
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+            Kelimelerin Hafızası: Modern Şiirde Gece İmgesi
+          </h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Gecenin sessizliği şairin dilinde nasıl bir sığınağa dönüşür? Çağdaş mısralar üzerine kapsamlı bir edebiyat incelemesi.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIQeF_U6n2YZ5ECOvlBjLEolEeWQkWZFDYXxhZtlt-nywsGD97TjgYETvfSK-w0AdQEnfz7A8hO1GtzIL2I3DsSkVbumJfxcuN38PRbvsEpgirAMlBR18MKsoaq1rTMBC2HIruFfqaACygfZkhJQffCM0vU-6LSbrGChGJBGrpZR4ADSYt_Xr6PK3a-2BTeUfkLv13yaQ8WCPuMqECO969xK-fl3V0AeQ6Ti6VQ1pnYljhpBH4" alt="Davut Koyuncu" class="w-8 h-8 rounded-full object-cover border border-neon-mavi" data-stitch-original-src="45555a1e000a4a5c===../../images/avatar_davut.jpg">
+              <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Davut Koyuncu</span>
+            </div>
+            <span class="font-mono text-mono-sm text-acik-mavi tabular-nums" data-design-text-token="mono-sm">6 dk. okuma</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Magazine Articles List -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Editörün Seçtikleri</h2>
+          <a href="#" class="font-label text-label-sm text-acik-mavi" data-design-text-token="label-sm">Arşiv</a>
+        </div>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant hover:border-neon-mavi p-gutter-md flex flex-col gap-gutter-sm transition-colors duration-state-change">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-acik-mavi font-label text-label-sm" data-design-text-token="label-sm">Deneme</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4 dk. okuma</span>
+          </div>
+          <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Sessizliğin Estetiği ve Boşluk</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Bir dizede söylenmeyenler, söylenenler kadar güçlü bir yankı bırakabilir.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-xs text-dark-on-surface-variant">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Zeynep Yılmaz</span>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">
+                <span class="material-symbols-outlined text-sm text-error" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span> 412
+              </span>
+              <span class="material-symbols-outlined text-lg text-acik-mavi">bookmark_border</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant hover:border-neon-mavi p-gutter-md flex flex-col gap-gutter-sm transition-colors duration-state-change">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-acik-mavi font-label text-label-sm" data-design-text-token="label-sm">Kitap Değerlendirme</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">8 dk. okuma</span>
+          </div>
+          <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">İkinci Yeni’den Günümüze İmge</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Dijital çağda şiir kitaplarının okunma biçimleri ve yeni nesil antolojiler.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-xs text-dark-on-surface-variant">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Mehmet Arslan</span>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">
+                <span class="material-symbols-outlined text-sm text-error" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span> 289
+              </span>
+              <span class="material-symbols-outlined text-lg text-acik-mavi">bookmark_border</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Toast Feedback -->
+    <div id="toast" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-high border border-neon-mavi text-dark-on-surface font-label text-label-sm shadow-[0_0_16px_rgba(37,169,255,0.4)]"></div>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="Ana navigasyon" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-40 bg-dark-surface-container-low/95 backdrop-blur-md border-t border-dark-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../ana-sayfa/AnaSayfa.html" class="flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Ana Sayfa</span>
+        </a>
+        <a href="../siirler/Siirler.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-neon-mavi">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">ink_pen</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Şiirler</span>
+        </a>
+        <a href="../gonder-studio/GonderStudio.html" class="flex flex-col items-center gap-0.5 -mt-4">
+          <div class="w-12 h-12 rounded-full bg-dark-primary border-2 border-neon-mavi shadow-[0_0_18px_rgba(37,169,255,0.6)] flex items-center justify-center text-dark-on-primary">
+            <span class="material-symbols-outlined">add</span>
+          </div>
+          <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Gönder</span>
+        </a>
+        <a href="../bildirimler/Bildirimler.html" class="relative flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Bildirim</span>
+        </a>
+        <a href="../profil/Profil.html" class="flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">person</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Profil</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2000);
+      }
+
+      const backBtn = document.querySelector('header button[aria-label="Geri dön"]');
+      if (backBtn) backBtn.addEventListener('click', function () { window.location.href = '../ana-sayfa/AnaSayfa.html'; });
+
+      document.querySelectorAll('article').forEach(function (card) {
+        card.style.cursor = 'pointer';
+        card.addEventListener('click', function (e) {
+          if (e.target.textContent === 'bookmark_border' || e.target.textContent === 'bookmark') {
+            e.target.textContent = e.target.textContent === 'bookmark' ? 'bookmark_border' : 'bookmark';
+            showToast(e.target.textContent === 'bookmark' ? 'Makale kaydedildi' : 'Kaydedilenlerden çıkarıldı');
+            return;
+          }
+          showToast('Makale okuma modu açılıyor...');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

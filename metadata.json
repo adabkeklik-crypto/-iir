@@ -1,0 +1,6 @@
+{
+  "name": "MİSRA — Şiir ve Düşünce Ağı",
+  "description": "Davut Koyuncu'nun şiir, makale, sesli okuma, yarışma ve topluluk platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

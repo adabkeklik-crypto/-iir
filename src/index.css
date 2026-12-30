@@ -1,0 +1,311 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================================================
+   MİSRA — Soft Archival & Literary Tone System (6 harmonious themes)
+   Default: Keten Kâğıt (paper-soft) — warm cotton-paper serenity
+   ========================================================================= */
+
+:root,
+[data-theme="paper-soft"] {
+  --m-canvas: #f5f1ea;
+  --m-surface: #fbf8f3;
+  --m-surface-muted: #eee8de;
+  --m-surface-elevated: #ffffff;
+  --m-ink: #24211d;
+  --m-ink-soft: #544e46;
+  --m-ink-muted: #787065;
+  --m-border: rgba(36, 33, 29, 0.11);
+  --m-border-strong: rgba(36, 33, 29, 0.22);
+  --m-accent: #4c665f;
+  --m-accent-hover: #3d544e;
+  --m-accent-soft: #e6ece9;
+  --m-accent-ink: #fbf8f3;
+  --m-highlight: #f3eadb;
+  --m-glow: rgba(76, 102, 95, 0.12);
+  --m-warm: #8e7257;
+  --m-danger: #9e4b4b;
+  --m-success: #466e56;
+  --m-shadow-soft: 0 10px 32px -12px rgba(36, 33, 29, 0.08);
+  --m-shadow-lift: 0 20px 44px -18px rgba(36, 33, 29, 0.14);
+}
+
+[data-theme="mist-day"] {
+  --m-canvas: #eff2f5;
+  --m-surface: #f7f9fb;
+  --m-surface-muted: #e5eaef;
+  --m-surface-elevated: #ffffff;
+  --m-ink: #212832;
+  --m-ink-soft: #4c5766;
+  --m-ink-muted: #717d8c;
+  --m-border: rgba(33, 40, 50, 0.11);
+  --m-border-strong: rgba(33, 40, 50, 0.22);
+  --m-accent: #4d6480;
+  --m-accent-hover: #3c5068;
+  --m-accent-soft: #e4eaf1;
+  --m-accent-ink: #f7f9fb;
+  --m-highlight: #e7eef5;
+  --m-glow: rgba(77, 100, 128, 0.12);
+  --m-warm: #6d7f94;
+  --m-danger: #9e4b53;
+  --m-success: #456f64;
+  --m-shadow-soft: 0 10px 32px -12px rgba(33, 40, 50, 0.08);
+  --m-shadow-lift: 0 20px 44px -18px rgba(33, 40, 50, 0.14);
+}
+
+[data-theme="rose-dusk"] {
+  --m-canvas: #f6efed;
+  --m-surface: #fcf7f5;
+  --m-surface-muted: #ece2df;
+  --m-surface-elevated: #ffffff;
+  --m-ink: #2b2323;
+  --m-ink-soft: #5c4e4e;
+  --m-ink-muted: #827171;
+  --m-border: rgba(43, 35, 35, 0.11);
+  --m-border-strong: rgba(43, 35, 35, 0.22);
+  --m-accent: #7f5764;
+  --m-accent-hover: #674550;
+  --m-accent-soft: #f0e4e7;
+  --m-accent-ink: #fcf7f5;
+  --m-highlight: #f3e4e6;
+  --m-glow: rgba(127, 87, 100, 0.13);
+  --m-warm: #997468;
+  --m-danger: #9c4a52;
+  --m-success: #506f5d;
+  --m-shadow-soft: 0 10px 32px -12px rgba(43, 35, 35, 0.08);
+  --m-shadow-lift: 0 20px 44px -18px rgba(43, 35, 35, 0.14);
+}
+
+[data-theme="sage-garden"] {
+  --m-canvas: #eef2ed;
+  --m-surface: #f6f8f5;
+  --m-surface-muted: #e1e8df;
+  --m-surface-elevated: #fcfdfb;
+  --m-ink: #202821;
+  --m-ink-soft: #4c594e;
+  --m-ink-muted: #707d72;
+  --m-border: rgba(32, 40, 33, 0.11);
+  --m-border-strong: rgba(32, 40, 33, 0.22);
+  --m-accent: #4c6c56;
+  --m-accent-hover: #3b5744;
+  --m-accent-soft: #e0eae3;
+  --m-accent-ink: #f6f8f5;
+  --m-highlight: #e5eee6;
+  --m-glow: rgba(76, 108, 86, 0.12);
+  --m-warm: #7e735c;
+  --m-danger: #9a4f4b;
+  --m-success: #3e6b4f;
+  --m-shadow-soft: 0 10px 32px -12px rgba(32, 40, 33, 0.08);
+  --m-shadow-lift: 0 20px 44px -18px rgba(32, 40, 33, 0.14);
+}
+
+[data-theme="velvet-night"] {
+  --m-canvas: #191c22;
+  --m-surface: #21252d;
+  --m-surface-muted: #292e38;
+  --m-surface-elevated: #2d333f;
+  --m-ink: #eae5dc;
+  --m-ink-soft: #beb8ad;
+  --m-ink-muted: #8f8a82;
+  --m-border: rgba(234, 229, 220, 0.11);
+  --m-border-strong: rgba(234, 229, 220, 0.22);
+  --m-accent: #9bb4cb;
+  --m-accent-hover: #b2c8dc;
+  --m-accent-soft: rgba(155, 180, 203, 0.15);
+  --m-accent-ink: #191c22;
+  --m-highlight: rgba(155, 180, 203, 0.14);
+  --m-glow: rgba(155, 180, 203, 0.16);
+  --m-warm: #c9ab88;
+  --m-danger: #d48989;
+  --m-success: #8eb89d;
+  --m-shadow-soft: 0 14px 36px -14px rgba(0, 0, 0, 0.42);
+  --m-shadow-lift: 0 22px 50px -18px rgba(0, 0, 0, 0.54);
+}
+
+[data-theme="amber-evening"] {
+  --m-canvas: #1f1b17;
+  --m-surface: #27221d;
+  --m-surface-muted: #312a24;
+  --m-surface-elevated: #362f28;
+  --m-ink: #eee6d9;
+  --m-ink-soft: #c4b8a6;
+  --m-ink-muted: #978b7b;
+  --m-border: rgba(238, 230, 217, 0.11);
+  --m-border-strong: rgba(238, 230, 217, 0.22);
+  --m-accent: #cca67a;
+  --m-accent-hover: #dab890;
+  --m-accent-soft: rgba(204, 166, 122, 0.16);
+  --m-accent-ink: #1f1b17;
+  --m-highlight: rgba(204, 166, 122, 0.14);
+  --m-glow: rgba(204, 166, 122, 0.16);
+  --m-warm: #b58d67;
+  --m-danger: #d68b85;
+  --m-success: #8fb897;
+  --m-shadow-soft: 0 14px 36px -14px rgba(0, 0, 0, 0.42);
+  --m-shadow-lift: 0 22px 50px -18px rgba(0, 0, 0, 0.54);
+}
+
+@theme {
+  /* Soft Semantic Tokens */
+  --color-canvas: var(--m-canvas);
+  --color-surface: var(--m-surface);
+  --color-surface-muted: var(--m-surface-muted);
+  --color-surface-elevated: var(--m-surface-elevated);
+  --color-ink: var(--m-ink);
+  --color-ink-soft: var(--m-ink-soft);
+  --color-ink-muted: var(--m-ink-muted);
+  --color-border-soft: var(--m-border);
+  --color-border-strong: var(--m-border-strong);
+  --color-accent: var(--m-accent);
+  --color-accent-hover: var(--m-accent-hover);
+  --color-accent-soft: var(--m-accent-soft);
+  --color-accent-ink: var(--m-accent-ink);
+  --color-highlight: var(--m-highlight);
+  --color-warm: var(--m-warm);
+  --color-danger: var(--m-danger);
+  --color-success: var(--m-success);
+
+  /* Typography — 2+1 Literary Pairing */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-headline: "Crimson Pro", Georgia, serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  /* Soft Elevation */
+  --shadow-soft: var(--m-shadow-soft);
+  --shadow-lift: var(--m-shadow-lift);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--m-canvas);
+  color: var(--m-ink);
+}
+
+body {
+  background-color: var(--m-canvas);
+  color: var(--m-ink);
+  transition: background-color 260ms ease, color 260ms ease;
+}
+
+.font-scale-large {
+  font-size: 108%;
+}
+
+.misra-paper-backdrop {
+  background-color: var(--m-canvas);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% 0%, var(--m-glow) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 45% at 90% 100%, var(--m-glow) 0%, transparent 55%);
+}
+
+/* Balance display headings to avoid orphan trailing words */
+.text-balance {
+  text-wrap: balance;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 350, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Quiet scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Soft editorial range sliders */
+input[type="range"].misra-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--m-border-strong);
+  outline: none;
+}
+input[type="range"].misra-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--m-accent);
+  border: 2px solid var(--m-surface-elevated);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+input[type="range"].misra-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+input[type="range"].misra-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--m-accent);
+  border: 2px solid var(--m-surface-elevated);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+}
+
+/* Subtle breathing waveform for active audio reading */
+@keyframes misra-wave {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.animate-misra-wave {
+  animation: misra-wave 1.15s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Subtle fade-in for screen transitions */
+@keyframes misra-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-misra-fade {
+  animation: misra-fade-in 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-misra-wave,
+  .animate-misra-fade {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

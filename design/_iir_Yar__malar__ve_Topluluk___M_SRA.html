@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="tr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Şiir Yarışmaları ve Topluluk — MİSRA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="63d0b25172a7444f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gece-siyahi': '#030817',
+        'lacivert': '#071B3B',
+        'kart-rengi': '#172A46',
+        'elektrik-mavi': '#075DCC',
+        'neon-mavi': '#25A9FF',
+        'acik-mavi': '#75C8FF',
+        'beyaz': '#FFFFFF',
+        'gri': '#8D9CB4',
+        'accent': '#25A9FF',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#FB7185',
+        'light-primary': '#075DCC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D3DEFF',
+        'light-on-primary-container': '#001A43',
+        'light-secondary': '#4B5E89',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FAF9FF',
+        'light-surface-container-low': '#F2F3FD',
+        'light-surface-container': '#EDEDF7',
+        'light-surface-container-high': '#E1E2EC',
+        'light-on-surface': '#071B3B',
+        'light-on-surface-variant': '#424753',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'dark-primary': '#075DCC',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#004398',
+        'dark-on-primary-container': '#D3DEFF',
+        'dark-secondary': '#75C8FF',
+        'dark-on-secondary': '#030817',
+        'dark-surface': '#030817',
+        'dark-surface-container-low': '#071B3B',
+        'dark-surface-container': '#0E1F3D',
+        'dark-surface-container-high': '#172A46',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#8D9CB4',
+        'dark-outline': '#25A9FF',
+        'dark-outline-variant': '#1E3A63',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'poem-body': ['18px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col relative pb-24">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-low/95 backdrop-blur-md border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../ana-sayfa/AnaSayfa.html" class="w-10 h-10 rounded-full bg-dark-primary-container border border-neon-mavi shadow-[0_0_14px_rgba(37,169,255,0.4)] flex items-center justify-center text-acik-mavi">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">ink_pen</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-headline-md text-dark-on-surface tracking-wide" data-design-text-token="headline-md">MİSRA</h1>
+          <p class="font-label text-label-sm text-acik-mavi text-balance" data-design-text-token="label-sm">Davut Koyuncu’nun şiir ve düşünce ağı</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../siirler/Siirler.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Ara" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-neon-mavi transition-colors duration-state-change">
+          <span class="material-symbols-outlined">search</span>
+        </a>
+        <a href="../bildirimler/Bildirimler.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Bildirimler" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-neon-mavi transition-colors duration-state-change">
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-gece-siyahi font-bold font-mono text-mono-sm flex items-center justify-center" data-design-text-token="mono-sm">3</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg px-page-margin pt-gutter-lg">
+
+      <!-- Active Contest Hero -->
+      <section class="rounded-lg bg-dark-surface-container-high border border-neon-mavi shadow-[0_0_24px_rgba(37,169,255,0.28)] overflow-hidden">
+        <div class="relative h-40">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3JpbcS3aE7y-EixQHEgBGUkXSmNHAVDXUcpGVhbOxAszqMp_sHVfg8L_HUdHglA4_-iUIaJ1370NBZQKSW4J7gE3huhG-VvDIZFh6GsnVN5dU6imEQ5RmpyS0tJL5mW1EVLrlbw9czMj-RgSHO2fE97_PlotgBipLPlKp-sSFGTzVoWCCvLg5B2DOiif_9-ZxTKxoEWcngPoyYOypzQ4dZ21DhgbtHPDURyaxWmZJB_9X_SS8K6NUc0oU" alt="Ay Işığında Gece Şiir Yarışması" class="w-full h-full object-cover" data-stitch-original-src="28e96315bd40d5dc===../../images/poem_moonlit_lake.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-gece-siyahi via-gece-siyahi/50 to-transparent p-gutter-md flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-gece-siyahi/85 border border-neon-mavi text-acik-mavi font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-sm text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">emoji_events</span>
+                Haftalık Yarışma
+              </span>
+              <span class="font-mono text-mono-sm text-dark-on-surface bg-gece-siyahi/85 px-gutter-sm py-gutter-xs rounded-full border border-dark-outline-variant tabular-nums" data-design-text-token="mono-sm">3 gün kaldı</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">Ay Işığında Gece Şiirleri</h2>
+          </div>
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Tema: Gece, ay ışığı ve sessizliğin içindeki umut. Birinci seçilen şiir MİSRA Dijital Dergi kapağında yayınlanır.
+          </p>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-acik-mavi tabular-nums" data-design-text-token="mono-sm">184 eser · 4.2K oy</span>
+            <button id="open-contest-modal" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary border border-neon-mavi shadow-[0_0_14px_rgba(37,169,255,0.45)] font-label text-label-lg hover:bg-neon-mavi hover:text-gece-siyahi transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Yarışmaya Katıl</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Voting Leaderboard -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Öne Çıkan Adaylar</h2>
+          <span class="font-label text-label-sm text-acik-mavi" data-design-text-token="label-sm">Canlı Oylama</span>
+        </div>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4cvIUXNRTJOZq-2QH-T5JjN03-U2WHGiluOljl9yP7DjHy0eZFHspH4ZNd6eBz8fQpylbQtFkiPLrMiAzsvGI4hp8BnI3WVfvufeuTYcmi81ePx02jtfavus9vNI9RpnB1MzH9cNgBWDhj8rEKZCbACRuVvtcgoa9UsCpdAomhIjln1QcUwRWbkxa025nUzq354iRNBBWmT6naFzmiKPbCvVWjuB92oycb03jq4uLTdqjhMZf" alt="Zeynep Yılmaz" class="w-11 h-11 rounded-full object-cover border border-neon-mavi shrink-0" data-stitch-original-src="c407338f762eedd8===../../images/avatar_zeynep.jpg">
+            <div class="min-w-0">
+              <h3 class="font-headline text-title-md text-dark-on-surface truncate" data-design-text-token="title-md">Gümüş Gölge</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant truncate" data-design-text-token="label-sm">Zeynep Yılmaz · 642 oy</p>
+            </div>
+          </div>
+          <button type="button" data-votes="642" class="vote-btn shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-low border border-neon-mavi text-acik-mavi font-label text-label-sm hover:bg-dark-primary hover:text-dark-on-primary">
+            <span class="material-symbols-outlined text-base">thumb_up</span>
+            <span data-design-text-token="label-sm">Oy Ver</span>
+          </button>
+        </article>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEYXoLKWeKgwLFOHUSVr12yEvOlZaZhtxrmIES3_lO36noghtExeeJh-7i9OfTIXV4-WoZrxTPcw0Ek-Q-0AS6kKSQhlbfJTcsrbJMfTYclQ7B-yj-FQfBw-uNwsNk76ZZNt0_5hfZdXeYWVuD5bWucHGQS3PSCbkBNWl-MrNncCNsIPLrbi2iJMYx7nFIQ3t-oXpNgWpDYtfJM-a6MKp3RcqcogYm24PXve3JlKyPcxUUIFhuig" alt="Mehmet Arslan" class="w-11 h-11 rounded-full object-cover border border-dark-outline-variant shrink-0" data-stitch-original-src="ea0e72f2973684c8===../../images/avatar_mehmet.jpg">
+            <div class="min-w-0">
+              <h3 class="font-headline text-title-md text-dark-on-surface truncate" data-design-text-token="title-md">Suskun Yıldızlar</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant truncate" data-design-text-token="label-sm">Mehmet Arslan · 518 oy</p>
+            </div>
+          </div>
+          <button type="button" data-votes="518" class="vote-btn shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-low border border-neon-mavi text-acik-mavi font-label text-label-sm hover:bg-dark-primary hover:text-dark-on-primary">
+            <span class="material-symbols-outlined text-base">thumb_up</span>
+            <span data-design-text-token="label-sm">Oy Ver</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- Poetry Clubs & Groups -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Şiir Grupları</h2>
+          <span class="font-label text-label-sm text-acik-mavi" data-design-text-token="label-sm">Topluluk</span>
+        </div>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="min-w-0">
+            <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Gece Şairleri Meclisi</h3>
+            <p class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">1.480 üye · Haftalık sesli okuma</p>
+          </div>
+          <button type="button" class="club-join-btn shrink-0 whitespace-nowrap px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary border border-neon-mavi font-label text-label-sm">
+            <span data-design-text-token="label-sm">Katıldın</span>
+          </button>
+        </article>
+
+        <article class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="min-w-0">
+            <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Hece Ustaları Atölyesi</h3>
+            <p class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">892 üye · Vezin ve kafiye sohbetleri</p>
+          </div>
+          <button type="button" class="club-join-btn shrink-0 whitespace-nowrap px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-low text-acik-mavi border border-neon-mavi font-label text-label-sm">
+            <span data-design-text-token="label-sm">Katıl</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Contest Submission Modal -->
+    <div id="contest-modal" hidden class="fixed inset-0 z-50 bg-gece-siyahi/80 backdrop-blur-sm flex items-center justify-center p-page-margin">
+      <div class="w-full max-w-sm rounded-lg bg-dark-surface-container-low border border-neon-mavi shadow-[0_0_28px_rgba(37,169,255,0.4)] p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Yarışmaya Şiir Gönder</h3>
+          <button id="close-contest-modal" type="button" aria-label="Kapat" class="text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <input id="contest-title" type="text" placeholder="Şiir başlığı..." class="w-full rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant px-gutter-md py-gutter-sm font-body text-body-md focus:border-neon-mavi">
+        <textarea id="contest-body" rows="4" placeholder="Dörtlük veya serbest mısralarınızı yazın..." class="w-full rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant px-gutter-md py-gutter-sm font-headline text-poem-body focus:border-neon-mavi"></textarea>
+        <button id="submit-contest-entry" type="button" class="w-full py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary border border-neon-mavi font-label text-label-lg hover:bg-neon-mavi hover:text-gece-siyahi">
+          <span data-design-text-token="label-lg">Eseri Gönder</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Toast Feedback -->
+    <div id="toast" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-high border border-neon-mavi text-dark-on-surface font-label text-label-sm shadow-[0_0_16px_rgba(37,169,255,0.4)]"></div>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="Ana navigasyon" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-40 bg-dark-surface-container-low/95 backdrop-blur-md border-t border-dark-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../ana-sayfa/AnaSayfa.html" class="flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Ana Sayfa</span>
+        </a>
+        <a href="../siirler/Siirler.html" class="flex flex-col items-center gap-0.5 text-neon-mavi" aria-current="page">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">ink_pen</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Şiirler</span>
+        </a>
+        <a href="../gonder-studio/GonderStudio.html" class="flex flex-col items-center gap-0.5 -mt-4">
+          <div class="w-12 h-12 rounded-full bg-dark-primary border-2 border-neon-mavi shadow-[0_0_18px_rgba(37,169,255,0.6)] flex items-center justify-center text-dark-on-primary">
+            <span class="material-symbols-outlined">add</span>
+          </div>
+          <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Gönder</span>
+        </a>
+        <a href="../bildirimler/Bildirimler.html" class="relative flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Bildirim</span>
+        </a>
+        <a href="../profil/Profil.html" class="flex flex-col items-center gap-0.5 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined">person</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Profil</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2200);
+      }
+
+      document.querySelectorAll('.vote-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const voted = btn.getAttribute('data-voted') === 'true';
+          let count = parseInt(btn.getAttribute('data-votes'), 10);
+          const meta = btn.closest('article').querySelector('p');
+          const authorName = meta.textContent.split('·')[0].trim();
+          if (!voted) {
+            count += 1;
+            btn.setAttribute('data-voted', 'true');
+            btn.classList.remove('bg-dark-surface-container-low', 'text-acik-mavi');
+            btn.classList.add('bg-dark-primary', 'text-dark-on-primary');
+            btn.querySelector('span:last-child').textContent = 'Oylandı';
+            showToast('Oyunuz kaydedildi.');
+          } else {
+            count -= 1;
+            btn.setAttribute('data-voted', 'false');
+            btn.classList.add('bg-dark-surface-container-low', 'text-acik-mavi');
+            btn.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            btn.querySelector('span:last-child').textContent = 'Oy Ver';
+          }
+          btn.setAttribute('data-votes', String(count));
+          meta.textContent = authorName + ' · ' + count + ' oy';
+        });
+      });
+
+      document.querySelectorAll('.club-join-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const label = btn.querySelector('span');
+          if (label.textContent === 'Katıl') {
+            label.textContent = 'Katıldın';
+            btn.className = 'club-join-btn shrink-0 whitespace-nowrap px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary border border-neon-mavi font-label text-label-sm';
+            showToast('Gruba katıldınız.');
+          } else {
+            label.textContent = 'Katıl';
+            btn.className = 'club-join-btn shrink-0 whitespace-nowrap px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-low text-acik-mavi border border-neon-mavi font-label text-label-sm';
+          }
+        });
+      });
+
+      const modal = document.getElementById('contest-modal');
+      document.getElementById('open-contest-modal').addEventListener('click', function () { modal.hidden = false; });
+      document.getElementById('close-contest-modal').addEventListener('click', function () { modal.hidden = true; });
+      document.getElementById('submit-contest-entry').addEventListener('click', function () {
+        const title = document.getElementById('contest-title').value.trim();
+        if (!title) {
+          showToast('Lütfen şiir başlığı girin.');
+          return;
+        }
+        modal.hidden = true;
+        document.getElementById('contest-title').value = '';
+        document.getElementById('contest-body').value = '';
+        showToast('“' + title + '” yarışmaya gönderildi!');
+      });
+    })();
+  </script>
+
+
+</body></html>
